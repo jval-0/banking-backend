@@ -2,5 +2,5 @@ services:
   - type: web
     name: banking-backend
     env: java
-    buildCommand: ./mvnw clean package
+    buildCommand: chmod +x mvnw && ./mvnw clean package
     startCommand: java -jar target/*.jar
